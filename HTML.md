@@ -1,7 +1,7 @@
 # HTML
 ## Pagina Principal
 En la pagina principal tenemos 5 partados lo cuales son header, about, questions, testimony, footer
-### header
+### Header
 En este apartado tenemos la informacion principal de las ODS y algunos botones
 ### About
 Aqui presentamos los 17 objetivos y tambien puedes llegar a escojer alguno para seguir leyendo un poco más
