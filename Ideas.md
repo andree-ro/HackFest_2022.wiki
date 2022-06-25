@@ -1,9 +1,9 @@
 # Ideas
-* tener un diseño no muy cargado
-* buscar buenas combinaciones de colores 
-* buscar llamar la atencion de las personas que visiten la pagina
-* hacer dinamica la pagina 
+* Tener un diseño no muy cargado
+* Buscar buenas combinaciones de colores 
+* Buscar llamar la atencion de las personas que visiten la pagina
+* Hacer dinamica la pagina 
 # Propuestas 
-* utilizar los 17 objetivos 
-* conbinar los colores de cada objetivo con el color de cada pagina 
-* buscar apoyo a dibujantes  
+* Utilizar los 17 objetivos 
+* Combinar los colores de cada objetivo con el color de cada pagina 
+* Buscar apoyo a dibujantes  
