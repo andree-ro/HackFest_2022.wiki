@@ -4,7 +4,7 @@
 Esta es la documentación oficial de la página web "HackFest 2022" la cual es una página web acerca de los 17 objetivos de desarrollo sostenible propuestos por la ONU, siéntanse libres de poder visitar el sitio web.
 
 # Grupo 
-[Grupo de trabajo](Grupo_de_trabajo)
+* [Grupo de trabajo](Grupo_de_trabajo)
 # Planificación
 * [Boceto](Boceto)
 * [Ideas](Ideas)
