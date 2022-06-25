@@ -1,1 +1,2 @@
 # JavaScript
+Con JavaScript hicimos que el menu se pudiera desplegar, asi mismo que las preguntas colocadas en las diferentes paginas pudieran expandirse, tambien que los integrantes se pudieran correr de izquierda a derecha y viceversa 
